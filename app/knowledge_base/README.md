@@ -1,8 +1,24 @@
-# AI Python Learning Path Generator
+# 📘 Learning Path Generator
 
-A RAG-based AI application that generates personalized Python learning paths
-using a structured knowledge base and a web interface.
+An AI-powered Streamlit web app that generates structured learning roadmaps for:
+- Python
+- Machine Learning
+- Data Science
 
-## Run the App
-```bash
-streamlit run app/streamlit_app.py
+### 🚀 Features
+- Beginner / Intermediate / Advanced paths
+- Clean UI with Streamlit
+- YAML-based knowledge structure
+- Deployed on Streamlit Cloud
+
+### 🛠 Tech Stack
+- Python
+- Streamlit
+- YAML
+- GitHub
+
+### 🌐 Live App
+👉 https://ai-python-path-generator-xxxxx.streamlit.app
+
+### 👨‍💻 Developed By
+Habeeb Unissa

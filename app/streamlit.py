@@ -4,6 +4,18 @@ from retriever import retrieve_topics
 st.set_page_config(layout="wide")
 
 # ---------------- SIDEBAR ----------------
+
+# ---- Developer Credit (TOP LEFT) ----
+st.sidebar.markdown(
+    """
+    <div style="font-size:14px; color: gray; margin-bottom: 8px;">
+        👨‍💻 Developed by <b>Habeeb Unissa</b>
+    </div>
+    <hr style="margin-top:5px; margin-bottom:10px;">
+    """,
+    unsafe_allow_html=True
+)
+
 st.sidebar.title("🎓 Learning Journey")
 
 level = st.sidebar.selectbox(
@@ -34,10 +46,21 @@ if generate:
     if not topics:
         st.error("❌ No topics found for this selection.")
         st.stop()
-
+    
     st.markdown(f"## 📅 {topic} — {level} Level")
 
     for idx, t in enumerate(topics, start=1):
         st.markdown(f"**{idx}. {t}**")
 
     st.success("🎉 Learning Path Generated Successfully!")
+
+    # ---- Bottom Credit (UNCHANGED) ----
+    st.markdown(
+        """
+        <hr>
+        <div style="text-align: center; color: gray; font-size: 14px;">
+            Developed by <b>Habeeb Unissa</b>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
