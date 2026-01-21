@@ -1,0 +1,166 @@
+python:
+  beginner:
+    - title: Introduction to Python
+      explanation: Python basics, setup, and use cases.
+      topics:
+        - What is Python
+        - Installing Python
+        - First program
+      mcq:
+        question: Python is a ___ language?
+        options: [Low-level, High-level, Assembly, Machine]
+        answer: High-level
+
+    - title: Syntax & Variables
+      explanation: Learn syntax rules and variables.
+      topics:
+        - Indentation
+        - Variables
+        - Input/Output
+      mcq:
+        question: How do you assign a value?
+        options: [int x=5, var x=5, x=5, define x]
+        answer: x=5
+
+    - title: Data Types
+      explanation: Built-in data types.
+      topics:
+        - int, float
+        - string
+        - boolean
+      mcq:
+        question: Which function checks type?
+        options: [typeof, type, datatype, check]
+        answer: type
+
+    - title: Control Flow
+      explanation: Conditional logic and loops.
+      topics:
+        - if/else
+        - for loop
+        - while loop
+      mcq:
+        question: Which keyword checks condition?
+        options: [if, when, loop, check]
+        answer: if
+
+    - title: Functions & Collections
+      explanation: Functions and data structures.
+      topics:
+        - functions
+        - lists
+        - dictionaries
+      mcq:
+        question: Which keyword defines a function?
+        options: [func, define, def, function]
+        answer: def
+
+  intermediate:
+    - title: Advanced Functions
+      explanation: Functional programming concepts.
+      topics:
+        - lambda
+        - map/filter
+        - recursion
+      mcq:
+        question: Lambda creates?
+        options: [loop, function, class, object]
+        answer: function
+
+  advanced:
+    - title: Python Internals
+      explanation: Memory and performance internals.
+      topics:
+        - GIL
+        - memory management
+        - optimization
+      mcq:
+        question: GIL stands for?
+        options: [Global Interpreter Lock, General Index Logic, Graph Init Layer, None]
+        answer: Global Interpreter Lock
+machine learning:
+  advanced:
+    - title: Use Cases for Model Insights
+      explanation: |
+        Model insights help understand why a model makes certain predictions.
+        They are crucial for trust, compliance, debugging, and improving models.
+      topics:
+        - Why model interpretability matters
+        - Business and regulatory use cases
+        - Debugging ML models
+      mcq:
+        question: Why are model insights important?
+        options:
+          - To increase training speed
+          - To understand and trust predictions
+          - To remove data
+          - To avoid deployment
+        answer: To understand and trust predictions
+
+    - title: Permutation Importance
+      explanation: |
+        Permutation importance measures how much model performance decreases
+        when a feature’s values are randomly shuffled.
+      topics:
+        - Feature importance
+        - Model performance impact
+        - Feature shuffling
+      mcq:
+        question: What does permutation importance measure?
+        options:
+          - Feature correlation
+          - Feature randomness
+          - Impact of feature on model performance
+          - Feature scaling
+        answer: Impact of feature on model performance
+
+    - title: Partial Dependence Plots
+      explanation: |
+        Partial Dependence Plots (PDPs) show how a single feature affects
+        predictions while keeping other features constant.
+      topics:
+        - Feature effects
+        - Global model behavior
+        - PDP assumptions
+      mcq:
+        question: PDPs help understand?
+        options:
+          - Individual predictions
+          - Feature distribution
+          - Feature impact on predictions
+          - Data imbalance
+        answer: Feature impact on predictions
+
+    - title: SHAP Values
+      explanation: |
+        SHAP values explain individual predictions by assigning contribution
+        values to each feature using game theory.
+      topics:
+        - Shapley values
+        - Local explanations
+        - Feature contributions
+      mcq:
+        question: SHAP values explain?
+        options:
+          - Dataset size
+          - Feature importance globally
+          - Individual predictions
+          - Model accuracy
+        answer: Individual predictions
+
+    - title: Advanced Uses of SHAP Values
+      explanation: |
+        Advanced SHAP analysis includes aggregating values across datasets
+        to understand global patterns and feature interactions.
+      topics:
+        - Global SHAP analysis
+        - Feature interactions
+        - Model comparison
+      mcq:
+        question: Aggregated SHAP values are used for?
+        options:
+          - Model training
+          - Global insights
+          - Data cleaning
+          - Feature scaling
+        answer: Global insights

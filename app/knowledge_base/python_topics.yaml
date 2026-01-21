@@ -1,0 +1,75 @@
+python:
+  beginner:
+    - Variables and Data Types
+    - Input and Output
+    - Conditional Statements
+    - Loops
+    - Lists, Tuples, Sets
+    - Dictionaries
+    - Functions
+    - Strings
+    - Basic File Handling
+    - Basic Error Handling
+
+  intermediate:
+    - Lambda Functions
+    - List and Dictionary Comprehensions
+    - Modules and Packages
+    - Virtual Environments
+    - Object Oriented Programming
+    - Exception Handling
+    - Regular Expressions
+    - Working with APIs
+
+  advanced:
+    - Decorators
+    - Generators
+    - Context Managers
+    - Multithreading
+    - Async Programming
+    - Database Integration
+    - Flask / FastAPI
+
+
+machine_learning:
+  beginner:
+    - What is Machine Learning
+    - Types of Machine Learning
+    - ML Workflow
+    - NumPy Basics
+    - Pandas Basics
+    - Basic Statistics
+
+  intermediate:
+    - Linear Regression
+    - Logistic Regression
+    - Decision Trees
+    - Random Forest
+    - K-Means Clustering
+
+  advanced:
+    - Ensemble Learning
+    - XGBoost
+    - Neural Networks
+    - Model Deployment
+
+
+data_science:
+  beginner:
+    - What is Data Science
+    - Data Cleaning
+    - Exploratory Data Analysis
+    - Data Visualization
+
+  intermediate:
+    - Feature Engineering
+    - SQL for Data Science
+    - Hypothesis Testing
+    - Data Wrangling
+    - Data Storytelling
+    - Real World Datasets
+
+  advanced:
+    - Time Series Analysis
+    - Apache Spark
+    - Recommendation Systems
